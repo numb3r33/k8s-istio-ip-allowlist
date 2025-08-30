@@ -159,4 +159,4 @@ k8s-istio-ip-allowlist-kind/
 make kind-down
 ```
 
-MIT License © You
+MIT License ©
